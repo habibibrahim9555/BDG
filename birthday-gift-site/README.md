@@ -1,4 +1,4 @@
-# A Birthday Surprise — Omar Asran
+# A Birthday Surprise — Layla Ashraf
 
 A responsive, single-page birthday microsite built with plain HTML, CSS, and JavaScript. It has no backend, database, framework, or package installation requirement.
 
@@ -37,7 +37,7 @@ PNG or WebP files can be used too; update the matching `image` path in `js/conte
 
 The photos after the regular gallery are protected by a playful password gate.
 
-- The default password is `OMAR2026`.
+- The default password is `Layla2026`.
 - Change `lockedPhotoPassword` in `js/content.js` to use another password.
 - Put extra photos in `assets/images/locked/`.
 - Configure their filenames and captions in `lockedMemories` in `js/content.js`.

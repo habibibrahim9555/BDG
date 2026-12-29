@@ -233,7 +233,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .locked-album-card > p:not(.eyebrow):not(.locked-message) { color: var(--muted); }
 .locked-icon { font-size: 2.8rem; margin-bottom: 8px; filter: drop-shadow(0 8px 18px rgba(245,168,200,.28)); }
 .locked-form { display: flex; gap: 10px; justify-content: center; margin-top: 22px; }
-.locked-form input { min-width: 0; width: 230px; border: 1px solid rgba(245,168,200,.28); border-radius: 99px; padding: 12px 16px; color: var(--cream); background: rgba(255,255,255,.07); outline: none; }
+.locked-form input { min-width: 0; width: 230px; border: 1px solid rgba(245,168,200,.28); border-radius: 99px; padding: 12px 16px; color: var(--cream); background: rgba(255,255,255,.07); font-size: 16px; outline: none; }
 .locked-form input:focus { border-color: var(--pink-bright); box-shadow: 0 0 0 3px rgba(245,168,200,.12); }
 .locked-message { min-height: 24px; margin: 14px 0 0; color: var(--gold); font-size: .82rem; }
 .locked-message.is-error { color: #ff9eae; }

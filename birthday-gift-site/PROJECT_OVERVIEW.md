@@ -1,13 +1,13 @@
 # Birthday Gift Site - Complete Project Overview
 
-**Project:** Omar's interactive birthday surprise website  
+**Project:** Layla's interactive birthday surprise website  
 **Technology:** HTML, CSS, and vanilla JavaScript  
 **Target:** Desktop phones, tablets, and modern browsers  
 **Last updated:** December 29, 2026
 
 ## Purpose
 
-This project is a personal, single-page birthday experience for Omar Asran. It presents a birthday wish as a series of interactive moments instead of a conventional static page.
+This project is a personal, single-page birthday experience for Layla Ashraf. It presents a birthday wish as a series of interactive moments instead of a conventional static page.
 
 The site has no backend, database, framework, package installation, or build step. It can be opened through a static web server or deployed to GitHub Pages.
 
@@ -16,7 +16,7 @@ The site has no backend, database, framework, package installation, or build ste
 The visitor progresses through these sections:
 
 1. **Welcome hero**
-   - Displays Omar's name and a personal introduction.
+   - Displays Layla's name and a personal introduction.
    - Opens the birthday wish section with a clear call-to-action button.
 
 2. **Birthday wish**
@@ -38,12 +38,12 @@ The visitor progresses through these sections:
 5. **Password-locked extra album**
    - Appears after the regular photo gallery.
    - Requires a password before extra photos are shown.
-   - The default password is `OMAR2026`.
+   - The default password is `Layla2026`.
    - Wrong passwords remain on the lock screen and show an error message.
    - Correct passwords reveal the extra memory cards.
 
 6. **Reasons jar**
-   - Shows five personal reasons for appreciating Omar.
+   - Shows five personal reasons for appreciating Layla.
    - Each jar click reveals one reason.
    - Five outlined hearts fill with one red `❤️` emoji per click.
    - After the fifth reason, the button continues to the letter.
@@ -53,7 +53,7 @@ The visitor progresses through these sections:
    - Includes a personalized greeting, sign-off, and sender name.
 
 8. **Final screen**
-   - Displays the final birthday wish and Omar's name.
+   - Displays the final birthday wish and Layla's name.
    - Allows the visitor to restart the experience.
 
 ## Project Structure
@@ -132,7 +132,7 @@ The extra album uses:
 The default password is:
 
 ```text
-OMAR2026
+Layla2026
 ```
 
 Place extra photos in `assets/images/locked/` and add entries such as:

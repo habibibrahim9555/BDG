@@ -1,7 +1,7 @@
 # Birthday Gift Site — Project Evaluation
 
 **Evaluation date:** December 28, 2026  
-**Recipient:** Omar Asran  
+**Recipient:** Lay  
 **Project type:** Static birthday microsite  
 **Overall rating:** 4.2 / 5
 
@@ -9,7 +9,7 @@
 
 The project is a polished, responsive, dependency-free birthday website built with HTML, CSS, and vanilla JavaScript. It has a clear single-page flow: introduction, candle wish, celebration, photo memories, reasons jar, personal letter, and final message.
 
-The personal content is now complete for Omar, and all five JavaScript reasons and three letter paragraphs are filled. The project remains easy to customize and does not require a build system. The main remaining improvements are documentation consistency, automated validation, and a few accessibility and reliability refinements.
+The personal content is now complete for Layla, and all five JavaScript reasons and three letter paragraphs are filled. The project remains easy to customize and does not require a build system. The main remaining improvements are documentation consistency, automated validation, and a few accessibility and reliability refinements.
 
 ## Technology and Structure
 
@@ -46,9 +46,9 @@ The personal content is now complete for Omar, and all five JavaScript reasons a
 
 ## Personal Content Evaluation
 
-The recipient name, intro, birthday celebration text, final wish, five reasons, letter greeting, three letter paragraphs, signoff, and sender name are personalized for Omar.
+The recipient name, intro, birthday celebration text, final wish, five reasons, letter greeting, three letter paragraphs, signoff, and sender name are personalized for Layla.
 
-The wording is warm and appropriate for a brother. It focuses on family, trust, shared memories, encouragement, and future success. The three-part letter provides a complete emotional arc: gratitude, shared history and support, then wishes for Omar's future.
+The wording is warm and appropriate for a love. It focuses on family, trust, shared memories, encouragement, and future success. The three-part letter provides a complete emotional arc: gratitude, shared history and support, then wishes for Layla's future.
 
 ## Media Evaluation
 
