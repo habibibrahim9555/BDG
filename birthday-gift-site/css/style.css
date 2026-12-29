@@ -38,7 +38,7 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -3; pointer-even
 .site-header nav a:hover { color: var(--pink-bright); }
 .sound-button { border: 1px solid rgba(255,255,255,.48); background: linear-gradient(120deg, #7650a8, #a85da8); color: #fff; border-radius: 99px; padding: 8px 13px; font-size: .75rem; font-weight: 700; white-space: nowrap; box-shadow: 0 8px 24px rgba(7,5,18,.32); backdrop-filter: blur(14px); }
 .sound-button span { margin-left: 5px; }
-.section-shell { position: relative; width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.section-shell { position: relative; width: 100vw; max-width: 100vw; margin: 0; padding-inline: clamp(24px, 6vw, 88px); }
 
 .hero { min-height: 100svh; padding-top: 120px; padding-bottom: 90px; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 4vw; }
 .hero-content { position: relative; z-index: 2; max-width: 610px; padding: 30px 0 50px; }
@@ -81,7 +81,7 @@ h1::after { content: ""; display: block; width: 86px; height: 2px; margin-top: 2
 h2 em { color: var(--pink); font-weight: 500; }
 .section-heading > p:last-child { color: var(--muted); max-width: 540px; margin: 0 auto; font-size: .93rem; line-height: 1.85; }
 .cake-stage { min-height: 430px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; padding: 35px 20px 25px; }
-.cake-glow { position: absolute; width: 400px; height: 260px; border-radius: 50%; background: rgba(204,126,171,.12); filter: blur(65px); pointer-events: none; }
+.cake-glow { position: absolute; width: min(400px, 100%); height: 260px; border-radius: 50%; background: rgba(204,126,171,.12); filter: blur(65px); pointer-events: none; }
 .cake { position: relative; width: 280px; height: 245px; z-index: 1; filter: drop-shadow(0 22px 22px rgba(0,0,0,.25)); }
 .cake-bottom, .cake-middle, .cake-top { position: absolute; left: 50%; transform: translateX(-50%); background: linear-gradient(110deg, #a9578f, #e69cbb 48%, #a9578f); }
 .cake-bottom { width: 255px; height: 76px; bottom: 22px; border-radius: 12px 12px 22px 22px; background: linear-gradient(110deg, #8d477d, #d783ad 45%, #884574); }
@@ -179,7 +179,7 @@ h2 em { color: var(--pink); font-weight: 500; }
   .celebration-section { padding: 35px 0 80px; }
 }
 @media (max-width: 480px) {
-  .section-shell { width: min(100% - 34px, 1120px); }
+  .section-shell { width: 100vw; max-width: 100vw; padding-inline: 17px; }
   h1 { font-size: clamp(3.1rem, 15vw, 4.2rem); }.hero-copy { font-size: .9rem; }
   .hero-art { height: 310px; min-height: 300px; }.moon { width: 180px; height: 180px; }.orbit-one { width: 260px; height: 160px; }.orbit-two { width: 300px; height: 205px; }.gift-box { transform: scale(.72) rotate(-5deg); margin-top: 68px; }
   .section-heading h2, .celebration-card h2, .final-section h2 { font-size: 2.65rem; }
