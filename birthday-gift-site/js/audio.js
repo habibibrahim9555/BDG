@@ -21,9 +21,11 @@
       this.muted = false;
       this.pausedByUser = false;
       this.started = false;
+      this.resumeWhenVisible = false;
 
       this.loadPreference();
       this.setupControl();
+      this.setupVisibilityBehavior();
     }
 
     loadPreference() {
@@ -57,6 +59,22 @@
         }
       });
       this.updateControl();
+    }
+
+    setupVisibilityBehavior() {
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          this.resumeWhenVisible = Boolean(
+            this.music && !this.music.paused && !this.muted && !this.pausedByUser
+          );
+          if (this.resumeWhenVisible) this.music.pause();
+          return;
+        }
+
+        if (!this.resumeWhenVisible) return;
+        this.resumeWhenVisible = false;
+        this.resumeMusic();
+      });
     }
 
     updateControl() {
