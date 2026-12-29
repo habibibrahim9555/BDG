@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#130d2a">
+  <meta name="description" content="A heartfelt birthday surprise made for Omar Asran.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Birthday Surprise for Omar Asran">
+  <meta property="og:description" content="A heartfelt birthday surprise made just for Omar.">
+  <meta name="twitter:card" content="summary">
+  <title>A Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="star-field" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Back to the beginning"><span class="brand-star">✦</span> a little something</a>
+    <nav aria-label="Main navigation">
+      <a href="#wish">The wish</a>
+      <a href="#memories">Memories</a>
+      <a href="#reasons">The reasons</a>
+      <a href="#letter">A letter</a>
+    </nav>
+    <button class="sound-button hidden" id="soundToggle" type="button" aria-pressed="true" aria-label="Mute sound">♫ <span>Sound on</span></button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little surprise, made with love <span class="eyebrow-line"></span></p>
+        <p class="hero-pretitle">Today is all about</p>
+        <h1><span id="heroName">[RECIPIENT NAME]</span><span class="title-sparkle">✧</span></h1>
+        <p class="hero-copy" id="heroMessage">[WRITE A SHORT INTRO MESSAGE IN js/content.js]</p>
+        <button class="primary-button" id="startButton" type="button">Open your surprise <span aria-hidden="true">→</span></button>
+        <p class="tiny-note">Best enjoyed with a little time and a happy heart.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="moon"></div>
+        <div class="gift-box"><div class="gift-lid"></div><div class="gift-ribbon ribbon-vertical"></div><div class="gift-ribbon ribbon-horizontal"></div><div class="gift-bow">♡</div></div>
+        <span class="floating-star star-a">✦</span><span class="floating-star star-b">✧</span><span class="floating-star star-c">·</span>
+        <span class="hero-art-caption">wrapped in stardust</span>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span> scroll to explore</div>
+    </section>
+
+    <section class="wish-section section-shell" id="wish">
+      <div class="section-heading">
+        <p class="eyebrow">01 / MAKE A WISH</p>
+        <h2>A birthday isn't complete<br>without <em>a wish.</em></h2>
+        <p>Take a breath, close your eyes for a second, and make a wish that belongs only to you.</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake-glow"></div>
+        <div class="cake" id="cake" role="img" aria-label="A birthday cake with three lit candles">
+          <div class="candle candle-left"><span class="flame"></span><span class="wick"></span></div>
+          <div class="candle candle-middle"><span class="flame"></span><span class="wick"></span></div>
+          <div class="candle candle-right"><span class="flame"></span><span class="wick"></span></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"><span class="icing-drip drip-one"></span><span class="icing-drip drip-two"></span><span class="icing-drip drip-three"></span></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="cake-instruction" id="cakeInstruction">Your candles are waiting…</p>
+        <button class="primary-button" id="blowButton" type="button">Make a wish &amp; blow the candles <br> 🙈😍يلا نطفي الشمع<span aria-hidden="true">✧</span></button>
+        <p class="interaction-message" id="wishMessage" aria-live="polite"></p>
+        <button class="primary-button hidden" id="afterWishButton" type="button">I made my wish — keep going →</button>
+      </div>
+    </section>
+
+    <section class="celebration-section section-shell" id="celebration">
+      <div class="celebration-card">
+        <div class="confetti-art" aria-hidden="true"><span>✦</span><span>✧</span><span>✴</span><span>✦</span><span>·</span><span>✧</span></div>
+        <p class="eyebrow">02 / LET'S CELEBRATE</p>
+        <h2>Happy birthday,<br><em id="celebrationName">[RECIPIENT NAME]</em></h2>
+        <p id="celebrationMessage">[WRITE THE BIRTHDAY CELEBRATION MESSAGE IN js/content.js]</p>
+        <button class="primary-button" id="toMemoriesButton" type="button">Let's take a little trip down memory lane <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="memories-section section-shell" id="memories">
+      <div class="section-heading split-heading">
+        <div><p class="eyebrow">03 / LITTLE TIME CAPSULE</p><h2>Some moments<br>deserve to <em>stay.</em></h2></div>
+        <p>A few snapshots, little adventures, and moments that are worth keeping close. Tap a photo to take a better look.</p>
+      </div>
+      <div class="memory-story" id="memoryStory" aria-label="Memories in sequence"></div>
+      <div class="memory-grid hidden" id="memoryGrid" aria-label="Photo memories"></div>
+      <p class="gallery-footnote">A collection of little moments that mean a lot.</p>
+
+      <div class="locked-album" id="lockedAlbum">
+        <div class="locked-album-card" id="lockedAlbumCard">
+          <div class="locked-icon" aria-hidden="true">🔒</div>
+          <p class="eyebrow">EXTRA PHOTO ALBUM</p>
+          <h3>A few memories are still sealed.</h3>
+          <p>Enter the secret password to unlock the extra photo collection.</p>
+          <form class="locked-form" id="lockedPhotoForm">
+            <label class="hidden" for="lockedPhotoPassword">Album password</label>
+            <input id="lockedPhotoPassword" type="password" autocomplete="off" placeholder="Enter password" aria-describedby="lockedPhotoMessage">
+            <button class="secondary-button" type="submit">Unlock photos <span aria-hidden="true">🔓</span></button>
+          </form>
+          <p class="locked-message" id="lockedPhotoMessage" aria-live="polite"></p>
+        </div>
+        <div class="locked-video-section hidden" id="lockedVideoSection" aria-label="Unlocked video memory">
+          <p class="eyebrow">A LITTLE VIDEO FOR YOU</p>
+          <h3 id="lockedVideoTitle">One moment worth playing again.</h3>
+          <div class="locked-video-frame">
+            <video id="lockedVideo" controls playsinline preload="metadata"></video>
+          </div>
+          <p class="locked-video-caption" id="lockedVideoCaption"></p>
+        </div>
+        <div class="locked-memory-grid hidden" id="lockedMemoryGrid" aria-label="Unlocked photo memories"></div>
+        <div class="locked-video-section hidden" id="lockedVideoAfterPhotosSection" aria-label="Second unlocked video memory">
+          <p class="eyebrow">ONE MORE LITTLE MEMORY</p>
+          <h3 id="lockedVideoAfterPhotosTitle">Another little moment for you.</h3>
+          <div class="locked-video-frame">
+            <video id="lockedVideoAfterPhotos" controls playsinline preload="metadata"></video>
+          </div>
+          <p class="locked-video-caption" id="lockedVideoAfterPhotosCaption"></p>
+        </div>
+      </div>
+      <div class="memory-continue">
+        <button class="primary-button" id="toReasonsButton" type="button">Continue to the reasons <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="reasons-section section-shell" id="reasons">
+      <div class="section-heading">
+        <p class="eyebrow">04 / A JAR FULL OF LOVE</p>
+        <h2>Just a few reasons<br>why you're <em>one of a kind.</em></h2>
+        <p>There are a million things to appreciate about you. Here are a few, tucked away just for you.</p>
+      </div>
+      <div class="jar-area">
+        <div class="jar-glow"></div>
+        <div class="jar" id="reasonJar" role="button" tabindex="0" aria-expanded="false" aria-label="Open the jar to reveal a reason">
+          <div class="jar-lid"></div>
+          <div class="jar-neck"></div>
+          <div class="jar-body"><span class="jar-star js-one">✦</span><span class="jar-star js-two">✧</span><span class="jar-star js-three">✦</span><span class="jar-star js-four">✧</span><span class="jar-star js-five">·</span><span class="jar-sparkle">✴</span></div>
+        </div>
+        <div class="heart-progress" id="heartProgress" aria-label="Reason heart progress: 0 of 5 complete">
+          <span aria-hidden="true">♡</span><span aria-hidden="true">♡</span><span aria-hidden="true">♡</span><span aria-hidden="true">♡</span><span aria-hidden="true">♡</span>
+        </div>
+        <div class="reason-counter" id="reasonCounter">Your notes will appear here</div>
+        <div class="reason-reveal" aria-live="polite"><span class="reason-number" id="reasonNumber">♡</span><p id="reasonText">Open the jar to reveal a reason.</p></div>
+        <button class="secondary-button" id="reasonButton" type="button" aria-expanded="false" aria-controls="reasonText">Open a little note<br> مش هقولك إيه.. افتحي وشوفي بنفسك 🫣<span aria-hidden="true">♡</span></button>
+      </div>
+    </section>
+
+    <section class="letter-section section-shell" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">05 / A FEW WORDS FROM ME</p>
+        <h2>Something I wanted<br>you to <em>know.</em></h2>
+        <p>Some things are easier to say when they're written down.</p>
+      </div>
+      <div class="letter-wrap">
+        <div class="envelope" id="envelope" aria-hidden="true"><div class="envelope-back"></div><div class="letter-paper"><span>A letter for you,</span><span class="paper-lines"></span></div><div class="envelope-flap"></div><div class="envelope-heart">♡</div></div>
+        <button class="secondary-button" id="openLetterButton" type="button" aria-expanded="false" aria-controls="letterContent">Open your letter <span aria-hidden="true">✉</span></button>
+        <article class="letter-content hidden" id="letterContent" aria-live="polite">
+          <p class="letter-to" id="letterGreeting">Dear [NAME],</p>
+          <div id="letterParagraphs"></div>
+          <p class="letter-signoff" id="letterSignoff">[YOUR LETTER SIGN-OFF]</p>
+          <p class="letter-signature" id="letterSignature">[YOUR NAME]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-section section-shell" id="final">
+      <div class="final-stars" aria-hidden="true">✦　·　✧　　✴　·　✦　　✧</div>
+      <p class="eyebrow">ONE LAST THING…</p>
+      <h2>Here's to you<br>and everything <em>ahead.</em></h2>
+      <p id="finalMessage">[WRITE YOUR FINAL BIRTHDAY WISH IN js/content.js]</p>
+      <div class="final-heart" aria-hidden="true">♡</div>
+      <p class="final-name" id="finalName">Happy birthday, [NAME]!</p>
+      <button class="text-button" id="replayButton" type="button">↺ Start the surprise again</button>
+      <footer>Made with love, just for <span id="footerName">[RECIPIENT NAME]</span>.</footer>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none"></audio>
+
+  <div class="photo-modal hidden" id="photoModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo memory" aria-describedby="modalCaption">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close photo">×</button>
+    <img id="modalImage" src="" alt="">
+    <p id="modalCaption"></p>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="music-consent hidden" id="musicConsent" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="musicConsentTitle" aria-describedby="musicConsentDescription">
+    <div class="music-consent-card">
+      <p class="eyebrow">A LITTLE SOUNDTRACK</p>
+      <h2 id="musicConsentTitle">Would you like some music?</h2>
+      <p id="musicConsentDescription">Play the birthday soundtrack while you explore? Your browser needs your choice before it can start audio.</p>
+      <div class="music-consent-actions">
+        <button class="primary-button" id="enableMusicButton" type="button">Yes, play music <span aria-hidden="true">♫</span></button>
+        <button class="secondary-button" id="continueSilentButton" type="button">Continue without music</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
